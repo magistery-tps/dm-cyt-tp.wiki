@@ -12,4 +12,8 @@ Esto nos permite usar anaconda desde la consola (cmd o power shell) de windows.
 $ conda init
 ```
 
+**Paso 4**: Cerrar la consola(cmd) y volver a abrirla. 
+
+**Paso 5**: Enjoy ;)
+
 [Referencia](https://stackoverflow.com/questions/44597662/conda-command-is-not-recognized-on-windows-10)
