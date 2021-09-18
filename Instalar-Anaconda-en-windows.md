@@ -4,15 +4,15 @@
 
 ![](https://i.stack.imgur.com/11aGz.png)
 
-Esto nos permite usar anaconda desde la consola (cmd o power shell) de windows.
+Esto nos permite usar anaconda desde la consola (Git CDM) de windows.
 
-**Paso 3**: Para finalizar abrir cmd y correr el siguiente comando:
+**Paso 3**: Para finalizar abrir Git CDM y correr el siguiente comando:
 
 ```bash
 $ conda init
 ```
 
-**Paso 4**: Cerrar la consola(cmd) y volver a abrirla. 
+**Paso 4**: Cerrar la consola(Git CDM) y volver a abrirla. 
 
 **Paso 5**: Enjoy ;)
 
